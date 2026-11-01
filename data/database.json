@@ -250,6 +250,17 @@
       "balance": 0,
       "createdAt": "2026-11-01T17:52:59.961Z",
       "modifiedAt": "2026-11-01T17:52:59.961Z"
+    },
+    {
+      "id": "JLKjDNbbZ",
+      "uuid": "c72c9063-cf94-4d20-b45d-8876e4adfbb3",
+      "firstName": "mario",
+      "lastName": "bigode",
+      "username": "mario2",
+      "password": "$2a$10$9lAgOqyl8QsJtrBjCQeSPecuxkrWIqwXSP8.ykxg0I9qoYwLI87TK",
+      "balance": 0,
+      "createdAt": "2026-11-01T20:30:13.070Z",
+      "modifiedAt": "2026-11-01T20:30:13.070Z"
     }
   ],
   "contacts": [
