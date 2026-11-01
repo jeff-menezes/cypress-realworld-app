@@ -4,6 +4,18 @@ import "./commands";
 import { isMobile } from "./utils";
 
 beforeEach(() => {
+  // Limpar Service Worker e caches que possam ter ficado gravados no localhost:3000
+  if (typeof window !== "undefined" && "serviceWorker" in window.navigator) {
+    window.navigator.serviceWorker.getRegistrations().then((registrations) => {
+      registrations.forEach((reg) => reg.unregister());
+    });
+  }
+  if (typeof window !== "undefined" && "caches" in window) {
+    window.caches.keys().then((keys) => {
+      keys.forEach((key) => window.caches.delete(key));
+    });
+  }
+
   // cy.intercept middleware to remove 'if-none-match' headers from all requests
   // to prevent the server from returning cached responses of API requests
   cy.intercept(

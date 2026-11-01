@@ -74,6 +74,182 @@
       "balance": 49474,
       "createdAt": "2023-12-07T04:39:38.383Z",
       "modifiedAt": "2024-03-07T00:07:36.510Z"
+    },
+    {
+      "id": "Sydaf8_3r",
+      "uuid": "8ffa1dd8-9648-4062-a923-4baec44b50d8",
+      "firstName": "Mario",
+      "lastName": "Cart",
+      "username": "marioc",
+      "password": "$2a$10$yYy4QnN7j5.Ku516A7AK.eu7JLuifT5GTjnL57A/W2YjYOu1yr8HW",
+      "balance": 0,
+      "createdAt": "2026-10-31T19:36:19.752Z",
+      "modifiedAt": "2026-10-31T19:36:19.752Z"
+    },
+    {
+      "id": "3RgdNDeC-",
+      "uuid": "34aa7d9c-5df5-4209-89bf-78160078911f",
+      "firstName": "mario",
+      "lastName": "bigode",
+      "username": "mario2",
+      "password": "$2a$10$QsJS.e9T2nb1NGmMXaz4jeYQVmBniwGdqmkWiVlzQ6ZAWnEDenWn6",
+      "balance": 0,
+      "createdAt": "2026-10-31T19:53:04.352Z",
+      "modifiedAt": "2026-10-31T19:53:04.352Z"
+    },
+    {
+      "id": "HbcZZ6D8r",
+      "uuid": "56521a9b-621a-42b1-adc6-57b2db2f2034",
+      "firstName": "mario",
+      "lastName": "bigode",
+      "username": "mario2",
+      "password": "$2a$10$8FzuTE0dIrtJdz4sFiU/R.B9a3ffSCvr.NFu/oGEf2mHoTdeVQ.cq",
+      "balance": 0,
+      "createdAt": "2026-10-31T19:57:46.631Z",
+      "modifiedAt": "2026-10-31T19:57:46.631Z"
+    },
+    {
+      "id": "MyaKnYDhP",
+      "uuid": "b2f3db50-2aa4-4f0a-8d5e-a2db1345cd7f",
+      "firstName": "mario",
+      "lastName": "bigode",
+      "username": "mario2",
+      "password": "$2a$10$o12Ip1141qNuA88MD/nAQOtpDILBZPJAJ4fB8KWHeRnIuQuEKSpEa",
+      "balance": 0,
+      "createdAt": "2026-10-31T21:38:52.438Z",
+      "modifiedAt": "2026-10-31T21:38:52.438Z"
+    },
+    {
+      "id": "2E23QaZnj",
+      "uuid": "1f797949-757f-4c69-9b07-1fd53205dc58",
+      "firstName": "mario",
+      "lastName": "bigode",
+      "username": "mario2",
+      "password": "$2a$10$8Vyj/ffUW0N.4x7SwCv43Oh8gOd6wrRIf2gtzvG3t9ojhzgtmotMe",
+      "balance": 0,
+      "createdAt": "2026-10-31T23:42:03.532Z",
+      "modifiedAt": "2026-10-31T23:42:03.532Z"
+    },
+    {
+      "id": "O7WYHdZul",
+      "uuid": "ba5014f6-a341-42f5-8c33-647986650d7f",
+      "firstName": "mario",
+      "lastName": "bigode",
+      "username": "mario2",
+      "password": "$2a$10$CNqZ4EoHxlOnLKVugjzb2O3OoHZu/SQMc7v7mAW29ezeREEX./Rq2",
+      "balance": 0,
+      "createdAt": "2026-10-31T23:46:36.083Z",
+      "modifiedAt": "2026-10-31T23:46:36.083Z"
+    },
+    {
+      "id": "Y41AXwno8",
+      "uuid": "35fa563d-1a82-402d-aea8-8977b8f5699c",
+      "firstName": "mario",
+      "lastName": "cart",
+      "username": "mario3",
+      "password": "$2a$10$ERwoibURmligWRQkfR5yoesN80ALh2rvAAEgqYmzvJsgBy0G.j8zK",
+      "balance": 0,
+      "createdAt": "2026-10-31T23:47:21.570Z",
+      "modifiedAt": "2026-10-31T23:47:21.570Z"
+    },
+    {
+      "id": "ruJRj_6UT",
+      "uuid": "1699c9e6-191b-402c-95e6-5a6551e667af",
+      "firstName": "dfdsf",
+      "lastName": "sdfdsf",
+      "username": "adfdsf",
+      "password": "$2a$10$HFX6EkDk/dibFwwcdL8d4OzZh3Vy59MR630ert8VUNJg9VnPIfUC6",
+      "balance": 0,
+      "createdAt": "2026-10-31T23:48:09.785Z",
+      "modifiedAt": "2026-10-31T23:48:09.785Z"
+    },
+    {
+      "id": "2Habacyus",
+      "uuid": "0c90fc41-2f32-45b3-8ca9-388d369b6184",
+      "firstName": "mario",
+      "lastName": "bigode",
+      "username": "mario2",
+      "password": "$2a$10$HL3ev0Ju4A80itIf3xBAOeDNBJBGuNDfHzb7Kzq.ix2Jkri39MiUS",
+      "balance": 0,
+      "createdAt": "2026-10-31T23:51:40.579Z",
+      "modifiedAt": "2026-10-31T23:51:40.579Z"
+    },
+    {
+      "id": "W2dCHNgn0",
+      "uuid": "9be08f0d-ea21-43ee-b51f-df3624a6bbe4",
+      "firstName": "mario",
+      "lastName": "bigode",
+      "username": "mario2",
+      "password": "$2a$10$O9o8zFPM.XoVxrqwNjY5peWAPRoasbz9mce7PRvnzRo7REiVkRWsq",
+      "balance": 0,
+      "createdAt": "2026-10-31T23:52:42.613Z",
+      "modifiedAt": "2026-10-31T23:52:42.613Z"
+    },
+    {
+      "id": "XBaX-5khD",
+      "uuid": "f25c4c95-ba78-4107-95ea-a743e0436c79",
+      "firstName": "mario",
+      "lastName": "bigode",
+      "username": "mario2",
+      "password": "$2a$10$nfz9M.4jTaNPKeioWstGUOzNCvL3StFFGlRPdGhogbumrLshGdR/u",
+      "balance": 0,
+      "createdAt": "2026-11-01T00:11:36.650Z",
+      "modifiedAt": "2026-11-01T00:11:36.650Z"
+    },
+    {
+      "id": "1XwORp9p8",
+      "uuid": "4c1454f3-abee-4634-9983-fb8278f94e83",
+      "firstName": "mario",
+      "lastName": "bigode",
+      "username": "mario2",
+      "password": "$2a$10$v6e7f2ODvftjVDlPwTRRO.RJulccLneqsPjH0zRY43f7AlhHBV.ha",
+      "balance": 0,
+      "createdAt": "2026-11-01T00:17:37.523Z",
+      "modifiedAt": "2026-11-01T00:17:37.523Z"
+    },
+    {
+      "id": "qGZZfZZjJ",
+      "uuid": "04081cc5-aaf5-4849-beef-35c69ea39afe",
+      "firstName": "mario",
+      "lastName": "bigode",
+      "username": "mario2",
+      "password": "$2a$10$YiQ/ifTRcJt4kVOQpMCS4ePMpq6ItD86DWfPbinQTPl17Ncn7hTSu",
+      "balance": 0,
+      "createdAt": "2026-11-01T00:19:34.950Z",
+      "modifiedAt": "2026-11-01T00:19:34.950Z"
+    },
+    {
+      "id": "jVugNrYvD",
+      "uuid": "e7d986f6-be23-462b-8457-96fcfffddf3f",
+      "firstName": "mario",
+      "lastName": "bigode",
+      "username": "mario2",
+      "password": "$2a$10$fNfogmzJsAZy38dGlHoDHeKZw1D/vQBa4OuU5Vk00Q3DpD71uQ0Di",
+      "balance": 0,
+      "createdAt": "2026-11-01T16:55:35.176Z",
+      "modifiedAt": "2026-11-01T16:55:35.176Z"
+    },
+    {
+      "id": "KFgNGv2VJ",
+      "uuid": "3b88aae0-4ac6-4524-9892-8e3b67b1dc18",
+      "firstName": "mario",
+      "lastName": "bigode",
+      "username": "mario2",
+      "password": "$2a$10$w/sLVtQ4VWkU.5ltDOhLPOZoYL3ekUad2ITyuEUb5E9V/0lAZV6dC",
+      "balance": 0,
+      "createdAt": "2026-11-01T17:49:43.123Z",
+      "modifiedAt": "2026-11-01T17:49:43.123Z"
+    },
+    {
+      "id": "Ri02TpQmS",
+      "uuid": "c6c6d982-0e54-4d6c-996a-5b532219bbcb",
+      "firstName": "mario",
+      "lastName": "bigode",
+      "username": "mario2",
+      "password": "$2a$10$Vg2V/UA0Vpz59JEfcA8MlOl49YLToi/a5llCyJi3L9k.xT7EF1/ay",
+      "balance": 0,
+      "createdAt": "2026-11-01T17:52:59.961Z",
+      "modifiedAt": "2026-11-01T17:52:59.961Z"
     }
   ],
   "contacts": [
@@ -253,6 +429,28 @@
       "isDeleted": false,
       "createdAt": "2024-01-26T14:01:01.815Z",
       "modifiedAt": "2024-03-07T08:44:31.174Z"
+    },
+    {
+      "id": "jobr4hqXR",
+      "uuid": "e5598d6c-2167-4c56-993d-5421d116f121",
+      "userId": "Sydaf8_3r",
+      "bankName": "mariobankk",
+      "accountNumber": "123456789",
+      "routingNumber": "123456789",
+      "isDeleted": false,
+      "createdAt": "2026-10-31T19:38:08.429Z",
+      "modifiedAt": "2026-10-31T19:38:08.429Z"
+    },
+    {
+      "id": "AaS1zEJK-",
+      "uuid": "2ceea522-1495-494f-8ad4-181ad8fe2c89",
+      "userId": "3RgdNDeC-",
+      "bankName": "dfgfdg",
+      "accountNumber": "987987987987",
+      "routingNumber": "987987987",
+      "isDeleted": false,
+      "createdAt": "2026-10-31T23:28:16.868Z",
+      "modifiedAt": "2026-10-31T23:28:16.868Z"
     }
   ],
   "transactions": [
@@ -10986,4 +11184,3 @@
     }
   ]
 }
-
