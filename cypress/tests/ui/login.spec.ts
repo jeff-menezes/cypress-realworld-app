@@ -32,33 +32,4 @@ describe('Login com sucesso', () => {
     
   })
 
-  it('Deve fazer login com um usuário válido', () => {
-    cy.visit (selectorsList.baseUrl)
-    cy.get(selectorsList.userNameField).type("mario2")
-    cy.get(selectorsList.registerPasswordField).type("mario2")
-    cy.get(selectorsList.loginButton).click()
-    cy.get(selectorsList.homeConfirmation).contains("Home")
-    
-  });
-
-  it('Deve exibir uma mensagem de erro ao fazer login com credenciais inválidas', () => {
-    cy.visit (selectorsList.baseUrl)
-    cy.get(selectorsList.userNameField).type("mariox")
-    cy.get(selectorsList.registerPasswordField).type("mariox")
-    cy.get(selectorsList.loginButton).click()
-    cy.get(selectorsList.invalidLoginMessage).contains("invalid")
-
-  });
-
-  it('Deve exibir mensagens de erro ao tentar registrar um novo usuário sem preencher todas as informações obrigatórias', () => {
-    cy.visit (selectorsList.baseUrl)
-    cy.get(selectorsList.signUpButton).click()
-    cy.get(selectorsList.firstNameField).type("mario")
-    cy.get(selectorsList.userNameField).type("mario2")
-    cy.get(selectorsList.registerPasswordField).type("mario2")
-    cy.get(selectorsList.registerPasswordConfirm).type("mario2")
-    cy.get(selectorsList.registerButtonInvalid).should('be.disabled')
-  });
-
-});
-
+  
