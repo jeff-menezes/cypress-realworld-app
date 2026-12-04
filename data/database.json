@@ -11,7 +11,7 @@
       "phoneNumber": "398-225-9900",
       "avatar": "https://api.dicebear.com/9.x/pixel-art/svg?seed=Ted",
       "defaultPrivacyLevel": "public",
-      "balance": 150953,
+      "balance": 310953,
       "createdAt": "2023-03-09T22:26:40.101Z",
       "modifiedAt": "2024-03-07T10:07:57.580Z"
     },
@@ -26,7 +26,7 @@
       "phoneNumber": "410-786-2112",
       "avatar": "https://api.dicebear.com/9.x/pixel-art/svg?seed=Kristian",
       "defaultPrivacyLevel": "private",
-      "balance": 93026,
+      "balance": 103026,
       "createdAt": "2023-04-23T13:52:10.979Z",
       "modifiedAt": "2024-03-07T09:07:46.709Z"
     },
@@ -71,196 +71,66 @@
       "phoneNumber": "990-583-8419",
       "avatar": "https://api.dicebear.com/9.x/pixel-art/svg?seed=Lia",
       "defaultPrivacyLevel": "public",
-      "balance": 49474,
+      "balance": 149474,
       "createdAt": "2023-12-07T04:39:38.383Z",
       "modifiedAt": "2024-03-07T00:07:36.510Z"
     },
     {
-      "id": "Sydaf8_3r",
-      "uuid": "8ffa1dd8-9648-4062-a923-4baec44b50d8",
-      "firstName": "Mario",
-      "lastName": "Cart",
-      "username": "marioc",
-      "password": "$2a$10$yYy4QnN7j5.Ku516A7AK.eu7JLuifT5GTjnL57A/W2YjYOu1yr8HW",
-      "balance": 0,
-      "createdAt": "2026-10-31T19:36:19.752Z",
-      "modifiedAt": "2026-10-31T19:36:19.752Z"
-    },
-    {
-      "id": "3RgdNDeC-",
-      "uuid": "34aa7d9c-5df5-4209-89bf-78160078911f",
+      "id": "HoX8kPSbo",
+      "uuid": "1d61b562-6cd7-461c-b65f-432693aa4c83",
       "firstName": "mario",
       "lastName": "bigode",
       "username": "mario2",
-      "password": "$2a$10$QsJS.e9T2nb1NGmMXaz4jeYQVmBniwGdqmkWiVlzQ6ZAWnEDenWn6",
+      "password": "$2a$10$NPQ5Stgda7COoP5WhSOgguCHNyLiOYCDDOv0dzGmA32PiGMKiuyfW",
       "balance": 0,
-      "createdAt": "2026-10-31T19:53:04.352Z",
-      "modifiedAt": "2026-10-31T19:53:04.352Z"
+      "createdAt": "2026-11-25T13:15:23.722Z",
+      "modifiedAt": "2026-11-25T13:15:23.722Z"
     },
     {
-      "id": "HbcZZ6D8r",
-      "uuid": "56521a9b-621a-42b1-adc6-57b2db2f2034",
+      "id": "vAUWoLpvP",
+      "uuid": "18b337e4-8d80-4d30-973a-b43ad5f074f8",
       "firstName": "mario",
       "lastName": "bigode",
       "username": "mario2",
-      "password": "$2a$10$8FzuTE0dIrtJdz4sFiU/R.B9a3ffSCvr.NFu/oGEf2mHoTdeVQ.cq",
+      "password": "$2a$10$qiTd5QYn.PJkEfJxs9odaeWWnUDkJyVNrhrNZjjXfASlofYlb8m0K",
       "balance": 0,
-      "createdAt": "2026-10-31T19:57:46.631Z",
-      "modifiedAt": "2026-10-31T19:57:46.631Z"
+      "createdAt": "2026-11-25T13:34:55.220Z",
+      "modifiedAt": "2026-11-25T13:34:55.220Z"
     },
     {
-      "id": "MyaKnYDhP",
-      "uuid": "b2f3db50-2aa4-4f0a-8d5e-a2db1345cd7f",
+      "id": "DovK_byAL",
+      "uuid": "ef58d034-6c6c-4610-8e76-dc59fdfe379b",
       "firstName": "mario",
       "lastName": "bigode",
       "username": "mario2",
-      "password": "$2a$10$o12Ip1141qNuA88MD/nAQOtpDILBZPJAJ4fB8KWHeRnIuQuEKSpEa",
+      "password": "$2a$10$wR9BS44//Jum9ZxLXv/znesT2LL9F2gwxPi7qPDHt4BxS5A6nRsOS",
       "balance": 0,
-      "createdAt": "2026-10-31T21:38:52.438Z",
-      "modifiedAt": "2026-10-31T21:38:52.438Z"
+      "createdAt": "2026-11-25T13:53:58.946Z",
+      "modifiedAt": "2026-11-25T13:53:58.946Z"
     },
     {
-      "id": "2E23QaZnj",
-      "uuid": "1f797949-757f-4c69-9b07-1fd53205dc58",
-      "firstName": "mario",
-      "lastName": "bigode",
-      "username": "mario2",
-      "password": "$2a$10$8Vyj/ffUW0N.4x7SwCv43Oh8gOd6wrRIf2gtzvG3t9ojhzgtmotMe",
+      "id": "er-EtZwxp",
+      "uuid": "f37d03c8-91f6-4a90-8c92-ed0650de2ecf",
+      "firstName": "jjteste",
+      "lastName": "teste",
+      "username": "jjteste",
+      "password": "$2a$10$27D5oOvqdZyyP6/OCxG/7.hm1lA6fHIIn7OZxQnfdb0K7AbkVm75G",
+      "email": "teste@teste.com",
+      "phoneNumber": "11961070801",
       "balance": 0,
-      "createdAt": "2026-10-31T23:42:03.532Z",
-      "modifiedAt": "2026-10-31T23:42:03.532Z"
+      "createdAt": "2026-11-25T18:21:24.411Z",
+      "modifiedAt": "2026-11-25T18:21:24.411Z"
     },
     {
-      "id": "O7WYHdZul",
-      "uuid": "ba5014f6-a341-42f5-8c33-647986650d7f",
-      "firstName": "mario",
-      "lastName": "bigode",
-      "username": "mario2",
-      "password": "$2a$10$CNqZ4EoHxlOnLKVugjzb2O3OoHZu/SQMc7v7mAW29ezeREEX./Rq2",
+      "id": "1mquSwBGL",
+      "uuid": "cf5c87f4-a942-4d95-8c73-3d37995565da",
+      "firstName": "bili",
+      "lastName": "bow",
+      "username": "bili",
+      "password": "$2a$10$bodaozuagLA.YQmPpooPM.Rr3Hh7BXyUbr.rzOhFqR1uZK19LuO2a",
       "balance": 0,
-      "createdAt": "2026-10-31T23:46:36.083Z",
-      "modifiedAt": "2026-10-31T23:46:36.083Z"
-    },
-    {
-      "id": "Y41AXwno8",
-      "uuid": "35fa563d-1a82-402d-aea8-8977b8f5699c",
-      "firstName": "mario",
-      "lastName": "cart",
-      "username": "mario3",
-      "password": "$2a$10$ERwoibURmligWRQkfR5yoesN80ALh2rvAAEgqYmzvJsgBy0G.j8zK",
-      "balance": 0,
-      "createdAt": "2026-10-31T23:47:21.570Z",
-      "modifiedAt": "2026-10-31T23:47:21.570Z"
-    },
-    {
-      "id": "ruJRj_6UT",
-      "uuid": "1699c9e6-191b-402c-95e6-5a6551e667af",
-      "firstName": "dfdsf",
-      "lastName": "sdfdsf",
-      "username": "adfdsf",
-      "password": "$2a$10$HFX6EkDk/dibFwwcdL8d4OzZh3Vy59MR630ert8VUNJg9VnPIfUC6",
-      "balance": 0,
-      "createdAt": "2026-10-31T23:48:09.785Z",
-      "modifiedAt": "2026-10-31T23:48:09.785Z"
-    },
-    {
-      "id": "2Habacyus",
-      "uuid": "0c90fc41-2f32-45b3-8ca9-388d369b6184",
-      "firstName": "mario",
-      "lastName": "bigode",
-      "username": "mario2",
-      "password": "$2a$10$HL3ev0Ju4A80itIf3xBAOeDNBJBGuNDfHzb7Kzq.ix2Jkri39MiUS",
-      "balance": 0,
-      "createdAt": "2026-10-31T23:51:40.579Z",
-      "modifiedAt": "2026-10-31T23:51:40.579Z"
-    },
-    {
-      "id": "W2dCHNgn0",
-      "uuid": "9be08f0d-ea21-43ee-b51f-df3624a6bbe4",
-      "firstName": "mario",
-      "lastName": "bigode",
-      "username": "mario2",
-      "password": "$2a$10$O9o8zFPM.XoVxrqwNjY5peWAPRoasbz9mce7PRvnzRo7REiVkRWsq",
-      "balance": 0,
-      "createdAt": "2026-10-31T23:52:42.613Z",
-      "modifiedAt": "2026-10-31T23:52:42.613Z"
-    },
-    {
-      "id": "XBaX-5khD",
-      "uuid": "f25c4c95-ba78-4107-95ea-a743e0436c79",
-      "firstName": "mario",
-      "lastName": "bigode",
-      "username": "mario2",
-      "password": "$2a$10$nfz9M.4jTaNPKeioWstGUOzNCvL3StFFGlRPdGhogbumrLshGdR/u",
-      "balance": 0,
-      "createdAt": "2026-11-01T00:11:36.650Z",
-      "modifiedAt": "2026-11-01T00:11:36.650Z"
-    },
-    {
-      "id": "1XwORp9p8",
-      "uuid": "4c1454f3-abee-4634-9983-fb8278f94e83",
-      "firstName": "mario",
-      "lastName": "bigode",
-      "username": "mario2",
-      "password": "$2a$10$v6e7f2ODvftjVDlPwTRRO.RJulccLneqsPjH0zRY43f7AlhHBV.ha",
-      "balance": 0,
-      "createdAt": "2026-11-01T00:17:37.523Z",
-      "modifiedAt": "2026-11-01T00:17:37.523Z"
-    },
-    {
-      "id": "qGZZfZZjJ",
-      "uuid": "04081cc5-aaf5-4849-beef-35c69ea39afe",
-      "firstName": "mario",
-      "lastName": "bigode",
-      "username": "mario2",
-      "password": "$2a$10$YiQ/ifTRcJt4kVOQpMCS4ePMpq6ItD86DWfPbinQTPl17Ncn7hTSu",
-      "balance": 0,
-      "createdAt": "2026-11-01T00:19:34.950Z",
-      "modifiedAt": "2026-11-01T00:19:34.950Z"
-    },
-    {
-      "id": "jVugNrYvD",
-      "uuid": "e7d986f6-be23-462b-8457-96fcfffddf3f",
-      "firstName": "mario",
-      "lastName": "bigode",
-      "username": "mario2",
-      "password": "$2a$10$fNfogmzJsAZy38dGlHoDHeKZw1D/vQBa4OuU5Vk00Q3DpD71uQ0Di",
-      "balance": 0,
-      "createdAt": "2026-11-01T16:55:35.176Z",
-      "modifiedAt": "2026-11-01T16:55:35.176Z"
-    },
-    {
-      "id": "KFgNGv2VJ",
-      "uuid": "3b88aae0-4ac6-4524-9892-8e3b67b1dc18",
-      "firstName": "mario",
-      "lastName": "bigode",
-      "username": "mario2",
-      "password": "$2a$10$w/sLVtQ4VWkU.5ltDOhLPOZoYL3ekUad2ITyuEUb5E9V/0lAZV6dC",
-      "balance": 0,
-      "createdAt": "2026-11-01T17:49:43.123Z",
-      "modifiedAt": "2026-11-01T17:49:43.123Z"
-    },
-    {
-      "id": "Ri02TpQmS",
-      "uuid": "c6c6d982-0e54-4d6c-996a-5b532219bbcb",
-      "firstName": "mario",
-      "lastName": "bigode",
-      "username": "mario2",
-      "password": "$2a$10$Vg2V/UA0Vpz59JEfcA8MlOl49YLToi/a5llCyJi3L9k.xT7EF1/ay",
-      "balance": 0,
-      "createdAt": "2026-11-01T17:52:59.961Z",
-      "modifiedAt": "2026-11-01T17:52:59.961Z"
-    },
-    {
-      "id": "JLKjDNbbZ",
-      "uuid": "c72c9063-cf94-4d20-b45d-8876e4adfbb3",
-      "firstName": "mario",
-      "lastName": "bigode",
-      "username": "mario2",
-      "password": "$2a$10$9lAgOqyl8QsJtrBjCQeSPecuxkrWIqwXSP8.ykxg0I9qoYwLI87TK",
-      "balance": 0,
-      "createdAt": "2026-11-01T20:30:13.070Z",
-      "modifiedAt": "2026-11-01T20:30:13.070Z"
+      "createdAt": "2026-12-04T00:14:07.594Z",
+      "modifiedAt": "2026-12-04T00:14:07.594Z"
     }
   ],
   "contacts": [
@@ -442,26 +312,37 @@
       "modifiedAt": "2024-03-07T08:44:31.174Z"
     },
     {
-      "id": "jobr4hqXR",
-      "uuid": "e5598d6c-2167-4c56-993d-5421d116f121",
-      "userId": "Sydaf8_3r",
-      "bankName": "mariobankk",
+      "id": "gizUi-ZUu",
+      "uuid": "0dfe5d19-6eb2-4bd9-bb84-e841bbc46db0",
+      "userId": "HoX8kPSbo",
+      "bankName": "BankTesting",
       "accountNumber": "123456789",
       "routingNumber": "123456789",
       "isDeleted": false,
-      "createdAt": "2026-10-31T19:38:08.429Z",
-      "modifiedAt": "2026-10-31T19:38:08.429Z"
+      "createdAt": "2026-11-25T18:40:55.273Z",
+      "modifiedAt": "2026-11-25T18:40:55.273Z"
     },
     {
-      "id": "AaS1zEJK-",
-      "uuid": "2ceea522-1495-494f-8ad4-181ad8fe2c89",
-      "userId": "3RgdNDeC-",
+      "id": "yEnUF-Fcp",
+      "uuid": "43e296e7-5f9a-4619-9de9-8bbef66a4d5f",
+      "userId": "er-EtZwxp",
       "bankName": "dfgfdg",
-      "accountNumber": "987987987987",
+      "accountNumber": "123456789",
       "routingNumber": "987987987",
       "isDeleted": false,
-      "createdAt": "2026-10-31T23:28:16.868Z",
-      "modifiedAt": "2026-10-31T23:28:16.868Z"
+      "createdAt": "2026-11-25T18:41:20.740Z",
+      "modifiedAt": "2026-11-25T18:41:20.740Z"
+    },
+    {
+      "id": "gOAfp5JwN",
+      "uuid": "ae0a167b-ec2c-4004-b725-037f3bd1fd8e",
+      "userId": "1mquSwBGL",
+      "bankName": "bilibili",
+      "accountNumber": "123456789",
+      "routingNumber": "123456789",
+      "isDeleted": false,
+      "createdAt": "2026-12-04T00:26:08.662Z",
+      "modifiedAt": "2026-12-04T00:26:08.662Z"
     }
   ],
   "transactions": [
@@ -10064,6 +9945,84 @@
       "requestResolvedAt": "",
       "createdAt": "2023-11-10T07:15:28.127Z",
       "modifiedAt": "2024-03-07T21:58:09.668Z"
+    },
+    {
+      "id": "XQwYBSaTg",
+      "uuid": "bb77c075-f39f-41bf-a7f8-5c1a42e1fdeb",
+      "amount": 20000,
+      "description": "Pagando dívida",
+      "receiverId": "uBmeaz5pX",
+      "senderId": "HoX8kPSbo",
+      "status": "complete",
+      "createdAt": "2026-11-26T01:35:45.870Z",
+      "modifiedAt": "2026-11-26T01:35:45.870Z"
+    },
+    {
+      "id": "IFH3S96BP",
+      "uuid": "050fbe27-356f-464c-90af-1520269e9d83",
+      "amount": 20000,
+      "description": "Pagando dívida",
+      "receiverId": "uBmeaz5pX",
+      "senderId": "HoX8kPSbo",
+      "status": "complete",
+      "createdAt": "2026-11-26T01:36:29.610Z",
+      "modifiedAt": "2026-11-26T01:36:29.610Z"
+    },
+    {
+      "id": "T2FXbHbYL",
+      "uuid": "fc595218-4620-4d29-a4ce-11a814bb1c54",
+      "amount": 20000,
+      "description": "Pagando dívida",
+      "receiverId": "uBmeaz5pX",
+      "senderId": "HoX8kPSbo",
+      "status": "complete",
+      "createdAt": "2026-11-30T17:36:55.984Z",
+      "modifiedAt": "2026-11-30T17:36:55.984Z"
+    },
+    {
+      "id": "kaatItUlV",
+      "uuid": "31e4a125-a9dd-4570-abef-55d071c3b86d",
+      "amount": 100000,
+      "description": "dfdf",
+      "receiverId": "uBmeaz5pX",
+      "senderId": "er-EtZwxp",
+      "status": "complete",
+      "createdAt": "2026-11-30T17:44:09.491Z",
+      "modifiedAt": "2026-11-30T17:44:09.491Z"
+    },
+    {
+      "id": "qguMONWSc",
+      "uuid": "4edf5ce2-6142-4255-85d4-85702754d9b2",
+      "amount": 10000,
+      "description": "pagamento 2",
+      "receiverId": "GjWovtg2hr",
+      "senderId": "er-EtZwxp",
+      "status": "complete",
+      "createdAt": "2026-12-02T17:52:32.084Z",
+      "modifiedAt": "2026-12-02T17:52:32.084Z"
+    },
+    {
+      "id": "h67XAgVQo",
+      "uuid": "22ce52b5-9f72-4bfa-bb92-eaefb8bc19d4",
+      "amount": 30000,
+      "description": "pagaemnto 3",
+      "receiverId": "_XblMqbuoP",
+      "senderId": "er-EtZwxp",
+      "status": "pending",
+      "requestStatus": "pending",
+      "createdAt": "2026-12-02T17:52:41.410Z",
+      "modifiedAt": "2026-12-02T17:52:41.410Z"
+    },
+    {
+      "id": "wVEufNA0w",
+      "uuid": "3960e475-7441-4e5a-b7c2-9ac2ccbc464f",
+      "amount": 100000,
+      "description": "pagamento 4",
+      "receiverId": "WHjJ4qR2R2",
+      "senderId": "er-EtZwxp",
+      "status": "complete",
+      "createdAt": "2026-12-02T17:52:54.907Z",
+      "modifiedAt": "2026-12-02T17:52:54.907Z"
     }
   ],
   "likes": [
@@ -10640,6 +10599,76 @@
       "isRead": false,
       "createdAt": "2024-02-01T18:53:45.699Z",
       "modifiedAt": "2024-03-07T17:13:52.110Z"
+    },
+    {
+      "id": "lW0sv9e2DP",
+      "uuid": "7159870b-2fdb-4215-bd10-57afdd1e55a8",
+      "userId": "uBmeaz5pX",
+      "transactionId": "XQwYBSaTg",
+      "status": "received",
+      "isRead": false,
+      "createdAt": "2026-11-26T01:35:47.755Z",
+      "modifiedAt": "2026-11-26T01:35:47.755Z"
+    },
+    {
+      "id": "ts46RbRhG0",
+      "uuid": "b28dfc46-e35c-4323-a897-e59704a63865",
+      "userId": "uBmeaz5pX",
+      "transactionId": "IFH3S96BP",
+      "status": "received",
+      "isRead": false,
+      "createdAt": "2026-11-26T01:36:29.759Z",
+      "modifiedAt": "2026-11-26T01:36:29.759Z"
+    },
+    {
+      "id": "kn0_alqdCG",
+      "uuid": "fc30f254-db71-4347-a024-67af8777ba72",
+      "userId": "uBmeaz5pX",
+      "transactionId": "T2FXbHbYL",
+      "status": "received",
+      "isRead": false,
+      "createdAt": "2026-11-30T17:36:56.467Z",
+      "modifiedAt": "2026-11-30T17:36:56.467Z"
+    },
+    {
+      "id": "F0AT-07WUj",
+      "uuid": "a772b572-9ce7-4e26-81ef-4928a3c6fe16",
+      "userId": "uBmeaz5pX",
+      "transactionId": "kaatItUlV",
+      "status": "received",
+      "isRead": false,
+      "createdAt": "2026-11-30T17:44:09.600Z",
+      "modifiedAt": "2026-11-30T17:44:09.600Z"
+    },
+    {
+      "id": "Sn-ue7nd5u",
+      "uuid": "2a1fe4e4-b137-45d8-b150-a37641fb6899",
+      "userId": "GjWovtg2hr",
+      "transactionId": "qguMONWSc",
+      "status": "received",
+      "isRead": false,
+      "createdAt": "2026-12-02T17:52:32.835Z",
+      "modifiedAt": "2026-12-02T17:52:32.835Z"
+    },
+    {
+      "id": "a5IXVx3QOk",
+      "uuid": "3d119708-5a71-4fd4-bf2c-7cf903bac62b",
+      "userId": "_XblMqbuoP",
+      "transactionId": "h67XAgVQo",
+      "status": "requested",
+      "isRead": false,
+      "createdAt": "2026-12-02T17:52:41.541Z",
+      "modifiedAt": "2026-12-02T17:52:41.541Z"
+    },
+    {
+      "id": "fNqhxCMEO",
+      "uuid": "b42fe13a-3628-40de-be86-0178b05fa641",
+      "userId": "WHjJ4qR2R2",
+      "transactionId": "wVEufNA0w",
+      "status": "received",
+      "isRead": false,
+      "createdAt": "2026-12-02T17:52:55.418Z",
+      "modifiedAt": "2026-12-02T17:52:55.418Z"
     }
   ],
   "banktransfers": [
@@ -11192,6 +11221,66 @@
       "transactionId": "gaggAe7wNoiC",
       "createdAt": "2023-03-24T22:18:19.407Z",
       "modifiedAt": "2024-03-07T13:32:42.472Z"
+    },
+    {
+      "id": "1oe6diflp",
+      "uuid": "9487d963-cf34-4a38-b9fa-5082b2cf68bc",
+      "userId": "HoX8kPSbo",
+      "amount": 20000,
+      "transactionId": "XQwYBSaTg",
+      "type": "withdrawal",
+      "createdAt": "2026-11-26T01:35:47.408Z",
+      "modifiedAt": "2026-11-26T01:35:47.408Z"
+    },
+    {
+      "id": "nqbIBz9ZM9",
+      "uuid": "7ba83ec4-4335-4ae9-90b6-ed15ae9012c5",
+      "userId": "HoX8kPSbo",
+      "amount": 20000,
+      "transactionId": "IFH3S96BP",
+      "type": "withdrawal",
+      "createdAt": "2026-11-26T01:36:29.616Z",
+      "modifiedAt": "2026-11-26T01:36:29.616Z"
+    },
+    {
+      "id": "U3KZhwowy",
+      "uuid": "1818c1e8-4f62-4baa-aec8-ca38793a5080",
+      "userId": "HoX8kPSbo",
+      "amount": 20000,
+      "transactionId": "T2FXbHbYL",
+      "type": "withdrawal",
+      "createdAt": "2026-11-30T17:36:56.302Z",
+      "modifiedAt": "2026-11-30T17:36:56.302Z"
+    },
+    {
+      "id": "3cGhEbRoqf",
+      "uuid": "93c31ce0-11f5-472b-a4bb-fdfbba887e8e",
+      "userId": "er-EtZwxp",
+      "amount": 100000,
+      "transactionId": "kaatItUlV",
+      "type": "withdrawal",
+      "createdAt": "2026-11-30T17:44:09.528Z",
+      "modifiedAt": "2026-11-30T17:44:09.528Z"
+    },
+    {
+      "id": "K4fD6FZEU",
+      "uuid": "021b0b1c-fc9c-43dd-9001-f9ef48dd8c84",
+      "userId": "er-EtZwxp",
+      "amount": 10000,
+      "transactionId": "qguMONWSc",
+      "type": "withdrawal",
+      "createdAt": "2026-12-02T17:52:32.518Z",
+      "modifiedAt": "2026-12-02T17:52:32.518Z"
+    },
+    {
+      "id": "-EOPr8rhAD",
+      "uuid": "d9682ebb-07ed-4d61-af12-1191dc58fbf0",
+      "userId": "er-EtZwxp",
+      "amount": 100000,
+      "transactionId": "wVEufNA0w",
+      "type": "withdrawal",
+      "createdAt": "2026-12-02T17:52:54.976Z",
+      "modifiedAt": "2026-12-02T17:52:54.976Z"
     }
   ]
 }

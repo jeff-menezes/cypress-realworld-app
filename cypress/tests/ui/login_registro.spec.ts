@@ -1,4 +1,4 @@
-describe('Login com sucesso', () => {
+describe('Feature de Login e Cadastro', () => {
  
  const selectorsList = {
     baseUrl: "http://localhost:3000",
@@ -12,7 +12,7 @@ describe('Login com sucesso', () => {
     registerButton: "[type='submit']",
     loginButton: "[type='submit']",
     homeConfirmation: "[data-test='sidenav-home']",
-    invalidLoginMessage: ".MuiAlert-message",
+    invalidLoginMessage: "[role='alert']",
     registerButtonInvalid: "[type='submit']"
 
   }
