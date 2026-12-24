@@ -11,7 +11,7 @@
       "phoneNumber": "398-225-9900",
       "avatar": "https://api.dicebear.com/9.x/pixel-art/svg?seed=Ted",
       "defaultPrivacyLevel": "public",
-      "balance": 310953,
+      "balance": 150953,
       "createdAt": "2023-03-09T22:26:40.101Z",
       "modifiedAt": "2024-03-07T10:07:57.580Z"
     },
@@ -26,7 +26,7 @@
       "phoneNumber": "410-786-2112",
       "avatar": "https://api.dicebear.com/9.x/pixel-art/svg?seed=Kristian",
       "defaultPrivacyLevel": "private",
-      "balance": 103026,
+      "balance": 93026,
       "createdAt": "2023-04-23T13:52:10.979Z",
       "modifiedAt": "2024-03-07T09:07:46.709Z"
     },
@@ -71,66 +71,9 @@
       "phoneNumber": "990-583-8419",
       "avatar": "https://api.dicebear.com/9.x/pixel-art/svg?seed=Lia",
       "defaultPrivacyLevel": "public",
-      "balance": 149474,
+      "balance": 49474,
       "createdAt": "2023-12-07T04:39:38.383Z",
       "modifiedAt": "2024-03-07T00:07:36.510Z"
-    },
-    {
-      "id": "HoX8kPSbo",
-      "uuid": "1d61b562-6cd7-461c-b65f-432693aa4c83",
-      "firstName": "mario",
-      "lastName": "bigode",
-      "username": "mario2",
-      "password": "$2a$10$NPQ5Stgda7COoP5WhSOgguCHNyLiOYCDDOv0dzGmA32PiGMKiuyfW",
-      "balance": 0,
-      "createdAt": "2026-11-25T13:15:23.722Z",
-      "modifiedAt": "2026-11-25T13:15:23.722Z"
-    },
-    {
-      "id": "vAUWoLpvP",
-      "uuid": "18b337e4-8d80-4d30-973a-b43ad5f074f8",
-      "firstName": "mario",
-      "lastName": "bigode",
-      "username": "mario2",
-      "password": "$2a$10$qiTd5QYn.PJkEfJxs9odaeWWnUDkJyVNrhrNZjjXfASlofYlb8m0K",
-      "balance": 0,
-      "createdAt": "2026-11-25T13:34:55.220Z",
-      "modifiedAt": "2026-11-25T13:34:55.220Z"
-    },
-    {
-      "id": "DovK_byAL",
-      "uuid": "ef58d034-6c6c-4610-8e76-dc59fdfe379b",
-      "firstName": "mario",
-      "lastName": "bigode",
-      "username": "mario2",
-      "password": "$2a$10$wR9BS44//Jum9ZxLXv/znesT2LL9F2gwxPi7qPDHt4BxS5A6nRsOS",
-      "balance": 0,
-      "createdAt": "2026-11-25T13:53:58.946Z",
-      "modifiedAt": "2026-11-25T13:53:58.946Z"
-    },
-    {
-      "id": "er-EtZwxp",
-      "uuid": "f37d03c8-91f6-4a90-8c92-ed0650de2ecf",
-      "firstName": "jjteste",
-      "lastName": "teste",
-      "username": "jjteste",
-      "password": "$2a$10$27D5oOvqdZyyP6/OCxG/7.hm1lA6fHIIn7OZxQnfdb0K7AbkVm75G",
-      "email": "teste@teste.com",
-      "phoneNumber": "11961070801",
-      "balance": 0,
-      "createdAt": "2026-11-25T18:21:24.411Z",
-      "modifiedAt": "2026-11-25T18:21:24.411Z"
-    },
-    {
-      "id": "1mquSwBGL",
-      "uuid": "cf5c87f4-a942-4d95-8c73-3d37995565da",
-      "firstName": "bili",
-      "lastName": "bow",
-      "username": "bili",
-      "password": "$2a$10$bodaozuagLA.YQmPpooPM.Rr3Hh7BXyUbr.rzOhFqR1uZK19LuO2a",
-      "balance": 0,
-      "createdAt": "2026-12-04T00:14:07.594Z",
-      "modifiedAt": "2026-12-04T00:14:07.594Z"
     }
   ],
   "contacts": [
@@ -310,39 +253,6 @@
       "isDeleted": false,
       "createdAt": "2024-01-26T14:01:01.815Z",
       "modifiedAt": "2024-03-07T08:44:31.174Z"
-    },
-    {
-      "id": "gizUi-ZUu",
-      "uuid": "0dfe5d19-6eb2-4bd9-bb84-e841bbc46db0",
-      "userId": "HoX8kPSbo",
-      "bankName": "BankTesting",
-      "accountNumber": "123456789",
-      "routingNumber": "123456789",
-      "isDeleted": false,
-      "createdAt": "2026-11-25T18:40:55.273Z",
-      "modifiedAt": "2026-11-25T18:40:55.273Z"
-    },
-    {
-      "id": "yEnUF-Fcp",
-      "uuid": "43e296e7-5f9a-4619-9de9-8bbef66a4d5f",
-      "userId": "er-EtZwxp",
-      "bankName": "dfgfdg",
-      "accountNumber": "123456789",
-      "routingNumber": "987987987",
-      "isDeleted": false,
-      "createdAt": "2026-11-25T18:41:20.740Z",
-      "modifiedAt": "2026-11-25T18:41:20.740Z"
-    },
-    {
-      "id": "gOAfp5JwN",
-      "uuid": "ae0a167b-ec2c-4004-b725-037f3bd1fd8e",
-      "userId": "1mquSwBGL",
-      "bankName": "bilibili",
-      "accountNumber": "123456789",
-      "routingNumber": "123456789",
-      "isDeleted": false,
-      "createdAt": "2026-12-04T00:26:08.662Z",
-      "modifiedAt": "2026-12-04T00:26:08.662Z"
     }
   ],
   "transactions": [
@@ -9945,84 +9855,6 @@
       "requestResolvedAt": "",
       "createdAt": "2023-11-10T07:15:28.127Z",
       "modifiedAt": "2024-03-07T21:58:09.668Z"
-    },
-    {
-      "id": "XQwYBSaTg",
-      "uuid": "bb77c075-f39f-41bf-a7f8-5c1a42e1fdeb",
-      "amount": 20000,
-      "description": "Pagando dívida",
-      "receiverId": "uBmeaz5pX",
-      "senderId": "HoX8kPSbo",
-      "status": "complete",
-      "createdAt": "2026-11-26T01:35:45.870Z",
-      "modifiedAt": "2026-11-26T01:35:45.870Z"
-    },
-    {
-      "id": "IFH3S96BP",
-      "uuid": "050fbe27-356f-464c-90af-1520269e9d83",
-      "amount": 20000,
-      "description": "Pagando dívida",
-      "receiverId": "uBmeaz5pX",
-      "senderId": "HoX8kPSbo",
-      "status": "complete",
-      "createdAt": "2026-11-26T01:36:29.610Z",
-      "modifiedAt": "2026-11-26T01:36:29.610Z"
-    },
-    {
-      "id": "T2FXbHbYL",
-      "uuid": "fc595218-4620-4d29-a4ce-11a814bb1c54",
-      "amount": 20000,
-      "description": "Pagando dívida",
-      "receiverId": "uBmeaz5pX",
-      "senderId": "HoX8kPSbo",
-      "status": "complete",
-      "createdAt": "2026-11-30T17:36:55.984Z",
-      "modifiedAt": "2026-11-30T17:36:55.984Z"
-    },
-    {
-      "id": "kaatItUlV",
-      "uuid": "31e4a125-a9dd-4570-abef-55d071c3b86d",
-      "amount": 100000,
-      "description": "dfdf",
-      "receiverId": "uBmeaz5pX",
-      "senderId": "er-EtZwxp",
-      "status": "complete",
-      "createdAt": "2026-11-30T17:44:09.491Z",
-      "modifiedAt": "2026-11-30T17:44:09.491Z"
-    },
-    {
-      "id": "qguMONWSc",
-      "uuid": "4edf5ce2-6142-4255-85d4-85702754d9b2",
-      "amount": 10000,
-      "description": "pagamento 2",
-      "receiverId": "GjWovtg2hr",
-      "senderId": "er-EtZwxp",
-      "status": "complete",
-      "createdAt": "2026-12-02T17:52:32.084Z",
-      "modifiedAt": "2026-12-02T17:52:32.084Z"
-    },
-    {
-      "id": "h67XAgVQo",
-      "uuid": "22ce52b5-9f72-4bfa-bb92-eaefb8bc19d4",
-      "amount": 30000,
-      "description": "pagaemnto 3",
-      "receiverId": "_XblMqbuoP",
-      "senderId": "er-EtZwxp",
-      "status": "pending",
-      "requestStatus": "pending",
-      "createdAt": "2026-12-02T17:52:41.410Z",
-      "modifiedAt": "2026-12-02T17:52:41.410Z"
-    },
-    {
-      "id": "wVEufNA0w",
-      "uuid": "3960e475-7441-4e5a-b7c2-9ac2ccbc464f",
-      "amount": 100000,
-      "description": "pagamento 4",
-      "receiverId": "WHjJ4qR2R2",
-      "senderId": "er-EtZwxp",
-      "status": "complete",
-      "createdAt": "2026-12-02T17:52:54.907Z",
-      "modifiedAt": "2026-12-02T17:52:54.907Z"
     }
   ],
   "likes": [
@@ -10599,76 +10431,6 @@
       "isRead": false,
       "createdAt": "2024-02-01T18:53:45.699Z",
       "modifiedAt": "2024-03-07T17:13:52.110Z"
-    },
-    {
-      "id": "lW0sv9e2DP",
-      "uuid": "7159870b-2fdb-4215-bd10-57afdd1e55a8",
-      "userId": "uBmeaz5pX",
-      "transactionId": "XQwYBSaTg",
-      "status": "received",
-      "isRead": false,
-      "createdAt": "2026-11-26T01:35:47.755Z",
-      "modifiedAt": "2026-11-26T01:35:47.755Z"
-    },
-    {
-      "id": "ts46RbRhG0",
-      "uuid": "b28dfc46-e35c-4323-a897-e59704a63865",
-      "userId": "uBmeaz5pX",
-      "transactionId": "IFH3S96BP",
-      "status": "received",
-      "isRead": false,
-      "createdAt": "2026-11-26T01:36:29.759Z",
-      "modifiedAt": "2026-11-26T01:36:29.759Z"
-    },
-    {
-      "id": "kn0_alqdCG",
-      "uuid": "fc30f254-db71-4347-a024-67af8777ba72",
-      "userId": "uBmeaz5pX",
-      "transactionId": "T2FXbHbYL",
-      "status": "received",
-      "isRead": false,
-      "createdAt": "2026-11-30T17:36:56.467Z",
-      "modifiedAt": "2026-11-30T17:36:56.467Z"
-    },
-    {
-      "id": "F0AT-07WUj",
-      "uuid": "a772b572-9ce7-4e26-81ef-4928a3c6fe16",
-      "userId": "uBmeaz5pX",
-      "transactionId": "kaatItUlV",
-      "status": "received",
-      "isRead": false,
-      "createdAt": "2026-11-30T17:44:09.600Z",
-      "modifiedAt": "2026-11-30T17:44:09.600Z"
-    },
-    {
-      "id": "Sn-ue7nd5u",
-      "uuid": "2a1fe4e4-b137-45d8-b150-a37641fb6899",
-      "userId": "GjWovtg2hr",
-      "transactionId": "qguMONWSc",
-      "status": "received",
-      "isRead": false,
-      "createdAt": "2026-12-02T17:52:32.835Z",
-      "modifiedAt": "2026-12-02T17:52:32.835Z"
-    },
-    {
-      "id": "a5IXVx3QOk",
-      "uuid": "3d119708-5a71-4fd4-bf2c-7cf903bac62b",
-      "userId": "_XblMqbuoP",
-      "transactionId": "h67XAgVQo",
-      "status": "requested",
-      "isRead": false,
-      "createdAt": "2026-12-02T17:52:41.541Z",
-      "modifiedAt": "2026-12-02T17:52:41.541Z"
-    },
-    {
-      "id": "fNqhxCMEO",
-      "uuid": "b42fe13a-3628-40de-be86-0178b05fa641",
-      "userId": "WHjJ4qR2R2",
-      "transactionId": "wVEufNA0w",
-      "status": "received",
-      "isRead": false,
-      "createdAt": "2026-12-02T17:52:55.418Z",
-      "modifiedAt": "2026-12-02T17:52:55.418Z"
     }
   ],
   "banktransfers": [
@@ -11221,66 +10983,7 @@
       "transactionId": "gaggAe7wNoiC",
       "createdAt": "2023-03-24T22:18:19.407Z",
       "modifiedAt": "2024-03-07T13:32:42.472Z"
-    },
-    {
-      "id": "1oe6diflp",
-      "uuid": "9487d963-cf34-4a38-b9fa-5082b2cf68bc",
-      "userId": "HoX8kPSbo",
-      "amount": 20000,
-      "transactionId": "XQwYBSaTg",
-      "type": "withdrawal",
-      "createdAt": "2026-11-26T01:35:47.408Z",
-      "modifiedAt": "2026-11-26T01:35:47.408Z"
-    },
-    {
-      "id": "nqbIBz9ZM9",
-      "uuid": "7ba83ec4-4335-4ae9-90b6-ed15ae9012c5",
-      "userId": "HoX8kPSbo",
-      "amount": 20000,
-      "transactionId": "IFH3S96BP",
-      "type": "withdrawal",
-      "createdAt": "2026-11-26T01:36:29.616Z",
-      "modifiedAt": "2026-11-26T01:36:29.616Z"
-    },
-    {
-      "id": "U3KZhwowy",
-      "uuid": "1818c1e8-4f62-4baa-aec8-ca38793a5080",
-      "userId": "HoX8kPSbo",
-      "amount": 20000,
-      "transactionId": "T2FXbHbYL",
-      "type": "withdrawal",
-      "createdAt": "2026-11-30T17:36:56.302Z",
-      "modifiedAt": "2026-11-30T17:36:56.302Z"
-    },
-    {
-      "id": "3cGhEbRoqf",
-      "uuid": "93c31ce0-11f5-472b-a4bb-fdfbba887e8e",
-      "userId": "er-EtZwxp",
-      "amount": 100000,
-      "transactionId": "kaatItUlV",
-      "type": "withdrawal",
-      "createdAt": "2026-11-30T17:44:09.528Z",
-      "modifiedAt": "2026-11-30T17:44:09.528Z"
-    },
-    {
-      "id": "K4fD6FZEU",
-      "uuid": "021b0b1c-fc9c-43dd-9001-f9ef48dd8c84",
-      "userId": "er-EtZwxp",
-      "amount": 10000,
-      "transactionId": "qguMONWSc",
-      "type": "withdrawal",
-      "createdAt": "2026-12-02T17:52:32.518Z",
-      "modifiedAt": "2026-12-02T17:52:32.518Z"
-    },
-    {
-      "id": "-EOPr8rhAD",
-      "uuid": "d9682ebb-07ed-4d61-af12-1191dc58fbf0",
-      "userId": "er-EtZwxp",
-      "amount": 100000,
-      "transactionId": "wVEufNA0w",
-      "type": "withdrawal",
-      "createdAt": "2026-12-02T17:52:54.976Z",
-      "modifiedAt": "2026-12-02T17:52:54.976Z"
     }
   ]
 }
+
