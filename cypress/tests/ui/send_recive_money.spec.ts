@@ -21,20 +21,13 @@ describe('Feature de enviar dinheiro', () => {
 
 
   }
-//essa automação é relativa ao primeiro caso de teste, porém para o segundo não é necessário executar pois o site envia dinheiro mesmo sem saldo em conta
+//essa automação é relativa ao primeiro caso de teste, porém, para o segundo não é necessário executar pois o site envia dinheiro mesmo sem saldo em conta
   it('Deve enviar dinheiro com saldo suficiente com sucesso', () => { 
     cy.visit (selectorsList.baseUrl)
     cy.get(selectorsList.userNameField).type("mario2")
     cy.get(selectorsList.registerPasswordField).type("mario2")
     cy.get(selectorsList.loginButton).click()
     cy.get(selectorsList.homeConfirmation).contains("Home")
-    // cy.visit (selectorsList.baseUrl) //deve estar logado e na tela inicial para este teste
-    // cy.get(selectorsList.nextButton).click()
-    // cy.get(selectorsList.bankNameField).type("BankTesting")
-    // cy.get(selectorsList.routingField).type("123456789")
-    // cy.get(selectorsList.accountNumberField).type("123456789")
-    // cy.get(selectorsList.saveButton).click()
-    // cy.get(selectorsList.doneButton).click()
     cy.get(selectorsList.transactionButtonNew).click()
     cy.get(selectorsList.choosePerson).first().click()
     cy.get(selectorsList.amountField).type("200")
